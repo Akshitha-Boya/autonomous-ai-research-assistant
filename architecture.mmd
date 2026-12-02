@@ -1,0 +1,18 @@
+flowchart TD
+    A([User enters research goal]) --> B[AI Agent receives goal]
+    B --> C[Gemini LLM creates research plan]
+    C --> D[Agent executes plan]
+    D --> E[DuckDuckGo Search Tool]
+    E --> F[Collect search results]
+    F --> G[Webpage Reader Tool]
+    G --> H{Page read successful?}
+    H -- Yes --> I[Extract useful information]
+    H -- No --> J[Retry and recovery]
+    J --> G
+    I --> K[Generate research report]
+    K --> L[Save Markdown report]
+    K --> M[Save JSON report]
+    D --> N[Save execution logs]
+    L --> O([Final Output])
+    M --> O
+    N --> O

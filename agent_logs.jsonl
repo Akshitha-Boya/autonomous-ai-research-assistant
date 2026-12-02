@@ -1,0 +1,37 @@
+{"time": "2026-12-02T06:49:25.345938+00:00", "event": "AGENT_STARTED", "details": {"goal": "Research AI trends in 2026", "model": "gemini-3.5-flash-lite"}}
+{"time": "2026-12-02T06:49:25.535292+00:00", "event": "PLANNING_STARTED", "details": {"goal": "Research AI trends in 2026"}}
+{"time": "2026-12-02T06:49:25.539898+00:00", "event": "LLM_REQUEST", "details": {"model": "gemini-3.5-flash-lite", "attempt": 1}}
+{"time": "2026-12-02T06:49:26.600168+00:00", "event": "LLM_SUCCESS", "details": {"attempt": 1}}
+{"time": "2026-12-02T06:49:26.608380+00:00", "event": "PLAN_CREATED", "details": {"steps": [{"id": 1, "task": "Analyze Gartner and McKinsey technology horizon reports for 2026 enterprise AI predictions."}, {"id": 2, "task": "Investigate academic pre-prints and research lab roadmaps to identify breakthroughs in agentic AI and multi-modal models expected by 2026."}, {"id": 3, "task": "Synthesize regulatory updates and global AI governance frameworks projected to take effect by 2026."}]}}
+{"time": "2026-12-02T06:49:26.608380+00:00", "event": "STEP_STARTED", "details": {"step": 1, "task": "Analyze Gartner and McKinsey technology horizon reports for 2026 enterprise AI predictions."}}
+{"time": "2026-12-02T06:49:26.613538+00:00", "event": "SEARCH_TOOL_STARTED", "details": {"query": "Analyze Gartner and McKinsey technology horizon reports for 2026 enterprise AI predictions."}}
+{"time": "2026-12-02T06:49:29.147522+00:00", "event": "SEARCH_TOOL_SUCCESS", "details": {"result_count": 5}}
+{"time": "2026-12-02T06:49:29.150722+00:00", "event": "STEP_COMPLETED", "details": {"step": 1, "search_results": 5}}
+{"time": "2026-12-02T06:49:29.150722+00:00", "event": "STEP_STARTED", "details": {"step": 2, "task": "Investigate academic pre-prints and research lab roadmaps to identify breakthroughs in agentic AI and multi-modal models expected by 2026."}}
+{"time": "2026-12-02T06:49:29.158998+00:00", "event": "SEARCH_TOOL_STARTED", "details": {"query": "Investigate academic pre-prints and research lab roadmaps to identify breakthroughs in agentic AI and multi-modal models expected by 2026."}}
+{"time": "2026-12-02T06:49:30.663009+00:00", "event": "SEARCH_TOOL_SUCCESS", "details": {"result_count": 5}}
+{"time": "2026-12-02T06:49:30.663009+00:00", "event": "STEP_COMPLETED", "details": {"step": 2, "search_results": 5}}
+{"time": "2026-12-02T06:49:30.663009+00:00", "event": "STEP_STARTED", "details": {"step": 3, "task": "Synthesize regulatory updates and global AI governance frameworks projected to take effect by 2026."}}
+{"time": "2026-12-02T06:49:30.671934+00:00", "event": "SEARCH_TOOL_STARTED", "details": {"query": "Synthesize regulatory updates and global AI governance frameworks projected to take effect by 2026."}}
+{"time": "2026-12-02T06:49:35.391507+00:00", "event": "SEARCH_TOOL_ERROR", "details": {"error": "No results found."}}
+{"time": "2026-12-02T06:49:35.396750+00:00", "event": "STEP_COMPLETED", "details": {"step": 3, "search_results": 0}}
+{"time": "2026-12-02T06:49:35.398764+00:00", "event": "WEBPAGE_READER_STARTED", "details": {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"}}
+{"time": "2026-12-02T06:49:35.401272+00:00", "event": "DEMO_FAILURE_INJECTED", "details": {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"}}
+{"time": "2026-12-02T06:49:35.405775+00:00", "event": "RECOVERY_ACTION", "details": {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai", "attempt": 1, "error": "Demonstration failure: simulated webpage reading error."}}
+{"time": "2026-12-02T06:49:35.409067+00:00", "event": "RETRYING_WEBPAGE", "details": {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"}}
+{"time": "2026-12-02T06:49:36.417509+00:00", "event": "WEBPAGE_READER_STARTED", "details": {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"}}
+{"time": "2026-12-02T06:49:51.580539+00:00", "event": "WEBPAGE_READER_ERROR", "details": {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai", "error": "HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=15)"}}
+{"time": "2026-12-02T06:49:51.584144+00:00", "event": "RECOVERY_ACTION", "details": {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai", "attempt": 2, "error": "HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=15)"}}
+{"time": "2026-12-02T06:49:51.586166+00:00", "event": "RECOVERY_FAILED", "details": {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"}}
+{"time": "2026-12-02T06:49:51.590319+00:00", "event": "WEBPAGE_READER_STARTED", "details": {"url": "https://www.cheuqar.com/blog/2026-ai-predictions-gartner-mckinsey-forrester"}}
+{"time": "2026-12-02T06:49:52.425010+00:00", "event": "WEBPAGE_READER_SUCCESS", "details": {"characters": 37}}
+{"time": "2026-12-02T06:49:52.429194+00:00", "event": "WEBPAGE_READER_STARTED", "details": {"url": "https://aibradaa.com/blog/ai-industry-report-may-2026"}}
+{"time": "2026-12-02T06:49:53.994253+00:00", "event": "WEBPAGE_READER_SUCCESS", "details": {"characters": 7824}}
+{"time": "2026-12-02T06:49:54.009427+00:00", "event": "WEBPAGE_READER_STARTED", "details": {"url": "https://www.capitalnumbers.com/blog/enterprise-ai-trends-2026"}}
+{"time": "2026-12-02T06:49:54.671236+00:00", "event": "WEBPAGE_READER_SUCCESS", "details": {"characters": 15143}}
+{"time": "2026-12-02T06:49:54.679066+00:00", "event": "RESEARCH_COMPLETED", "details": {"search_results": 10, "pages_read": 3}}
+{"time": "2026-12-02T06:49:54.685329+00:00", "event": "REPORT_GENERATION_STARTED", "details": {}}
+{"time": "2026-12-02T06:49:54.690892+00:00", "event": "LLM_REQUEST", "details": {"model": "gemini-3.5-flash-lite", "attempt": 1}}
+{"time": "2026-12-02T06:50:00.523598+00:00", "event": "LLM_SUCCESS", "details": {"attempt": 1}}
+{"time": "2026-12-02T06:50:00.528731+00:00", "event": "REPORT_GENERATED", "details": {"markdown": "outputs\\final_report.md", "json": "outputs\\run_report.json"}}
+{"time": "2026-12-02T06:50:00.534969+00:00", "event": "AGENT_COMPLETED", "details": {}}
